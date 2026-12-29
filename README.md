@@ -1,5 +1,9 @@
 <h1 align="center">Hi 👋, I'm Tobechi</h1>
-<h3 align="center">Top-rated software engineer who thrives on intricate code architecture and solving complex technical tickets. I've architected and built robust software systems that can handle millions of requests, focusing on performance, security and maintainability. "Building High-Performance Software Systems!".</h3>
+<h3 align="center">Top-rated software engineer building fintech products and the foundations that make them reliable.
+
+I build mobile and web experiences for financial products, from local and multi-currency payments, to KYC/KYB verification, utility bills payments and card management across mobile and web applications.
+
+I’ve contributed to products generating millions in transactions volume, and serving thousands of individuals and businesses, helping make it easier to get cash, send money, and get paid through simple digital payment experiences.</h3>
 
 <div display="flex">
 <img src="https://komarev.com/ghpvc/?username=tobe01&label=Profile%20views&color=0e75b6&style=flat" alt="tobe01" /> 
@@ -43,3 +47,5 @@
 - [Engineering a Bank Transfer Flow in React Native](https://tobechiduru.hashnode.dev/engineering-a-bank-transfer-flow-in-react-native)
 - [Building Snap to Pay in React Native](https://tobechiduru.hashnode.dev/building-snap-to-pay-in-react-native)
 - [Building a Simple REST API with Node.js and Express](https://tobechiduru.hashnode.dev/building-a-simple-rest-api-with-nodejs-and-express)
+
+*[View All](https://tobechiduru.hashnode.dev/)*
