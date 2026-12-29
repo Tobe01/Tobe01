@@ -11,8 +11,6 @@
 </a>
 <div>
   
-[![Committers Top Badge](https://top-badge.vercel.app/nigeria/Tobe01?category=commits&label=&color=0e75b6&style=for-the-badge&rnkPrefix=Ranked%20&rnkSuffix=%20In%20Nigeria)](https://top-badge.vercel.app/nigeria/Tobe01?category=commits&label=&color=0e75b6&style=for-the-badge&rnkPrefix=Ranked%20&rnkSuffix=%20In%20Nigeria)
-
 <h3 align="left">Connect with me:</h3>
 <a href="https://twitter.com/_engrtee" target="_blank">
 <img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
