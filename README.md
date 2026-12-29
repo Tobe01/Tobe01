@@ -40,6 +40,6 @@
 
 ### 📕 Latest Blog Articles
 
-- [Building a Reusable Notification System with JavaScript and the DOM](https://tobechiduru.hashnode.dev/building-a-reusable-notification-system-with-javascript-and-the-dom)
-- [Building a Lightweight API Rate Limiter in Node.js Without External Libraries](https://tobechiduru.hashnode.dev/building-a-lightweight-api-rate-limiter-in-nodejs-without-external-libraries)
-- [Penetration Testing for Developers](https://tobechiduru.hashnode.dev/what-is-penetration-testing-simple-explanation-for-developers)
+- [Engineering a Bank Transfer Flow in React Native](https://tobechiduru.hashnode.dev/engineering-a-bank-transfer-flow-in-react-native)
+- [Building Snap to Pay in React Native](https://tobechiduru.hashnode.dev/building-snap-to-pay-in-react-native)
+- [Building a Simple REST API with Node.js and Express](https://tobechiduru.hashnode.dev/building-a-simple-rest-api-with-nodejs-and-express)
