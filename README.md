@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tobechi</h1>
-<h3 align="center">Top-rated mobile and web software engineer building fintech products and the foundations that make them reliable.
-
-I’ve contributed to products generating millions in transactions volume, and serving thousands of individuals and businesses, helping make it easier to get cash, send money, and get paid through simple digital payment experiences.</h3>
+<h3 align="center">Top-rated mobile and web software engineer building fintech products and the foundations that make them reliable. I’ve contributed to products generating millions in transactions volume, and serving thousands of individuals and businesses, helping make it easier to get cash, send money, and get paid through simple digital payment experiences.</h3>
 
 <div display="flex">
 <img src="https://komarev.com/ghpvc/?username=tobe01&label=Profile%20views&color=0e75b6&style=flat" alt="tobe01" /> 
