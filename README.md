@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Tobechi</h1>
 <h3 align="center">Top-rated software engineer building fintech products and the foundations that make them reliable.
 
-I build mobile and web experiences for financial products, from local and multi-currency payments, to KYC/KYB verification, utility bills payments and card management across mobile and web applications.
+I build mobile and web applications for fintech products, covering payments, KYC/KYB verification, utility bills, and card management.
 
-I’ve contributed to products generating millions in transactions volume, and serving thousands of individuals and businesses, helping make it easier to get cash, send money, and get paid through simple digital payment experiences.</h3>
+I've contributed to products processing millions in transactions and serving thousands of individuals and businesses, helping make digital financial services more accessible and reliable.</h3>
 
 <div display="flex">
 <img src="https://komarev.com/ghpvc/?username=tobe01&label=Profile%20views&color=0e75b6&style=flat" alt="tobe01" /> 
