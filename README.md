@@ -36,7 +36,7 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=tobe01&theme=radical&show_border=false)<br/>
 
 
-### 📕 Latest Blog Articles
+### 📕 Latest Technical Articles
 
 - [Engineering a Bank Transfer Flow in React Native](https://tobechiduru.hashnode.dev/engineering-a-bank-transfer-flow-in-react-native)
 - [Building Snap to Pay in React Native](https://tobechiduru.hashnode.dev/building-snap-to-pay-in-react-native)
